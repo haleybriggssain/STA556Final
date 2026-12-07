@@ -1,0 +1,42 @@
+---
+title: "STA 556 Final Project"
+author: "Haley Briggs"
+format: html
+jupyter: python3
+---
+
+# 1. Question and Data
+
+Are more males arrested than females in South Korea based on 2014 data?
+
+The data comes from the KOrean Statistical Information Service (KOSIS) 'Crime and Safety'
+section (https://kosis.kr/eng/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ETITLE&parmTabId=M_01_01#content-group).
+It displays "Total Number of Crime Occurrence (Cases)", "Occurrence Rate (Number/ Hundred
+Thousand Persons)", "Number of Arrests (Cases)", "Arrest Rate (%)", "Number of Arrested suspects
+(In person)", "Number of Arrested suspects-Male (In person)", "Number of Arrested suspects-Female
+(In person)", "Number of Arrested suspects-Unknownness (Person)", "Corporation (%)" as well as Crime
+Types and their corresponding categories, subcategories, and subsubcategories.
+
+The variables "Number of Arrested suspects-Female (In person)" and "Number of Arrested suspects-Male
+(In person)" are used to answer the question. For this specific question, categories,
+subcategories, or subsubcategories are not necessary; however, the various categories are useful in order
+to fully explore the data.
+
+The main limitation of the data is that it only includes 2014 arrests. In order to understand how
+arrests are in South Korea more recently, it would be better to get data from more recent years. Despite
+that, the data can still be useful to understand South Korean arrests in general.
+
+# 2. Reproducible Data Workflow
+
+The columns need to be updated, the values in the first four columns need to align with each other, the
+data types need to be fixed, and the missing data points need to be addressed.
+
+# 3. Modular Python Code
+
+The functions clean_columns and percentage_column in the src folder are used for the data to be cleaned
+and processed in 01-clean-raw-data.ipynb and 02-process-clean-data.ipynb. The function clean_columns
+simplifies or alters column values. The function percentage_column creates a percentage column. For this
+data, percentage_column is used to create a Male Arrest Rate and a Female Arrest Rate. 
+
+# 4. Analysis and Visualization
+

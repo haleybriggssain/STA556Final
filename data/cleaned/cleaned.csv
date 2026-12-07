@@ -1,0 +1,246 @@
+ActType,Cat,Subcat,Subsubcat,Total Number of Crime Occurrence (Cases),Occurrence Rate (Number/ Hundred Thousand Persons),Number of Arrests (Cases),Arrest Rate (%),Number of Arrested suspects (In person),Number of Arrested suspects-Male (In person),Number of Arrested suspects-Female (In person),Number of Arrested suspects-Unknownness (Person),Corporation (%),level
+All,All,All,All,1729975,3378,1363515,79,1405185,1074546,297342,33297,15212,0
+Criminal Act,All,All,All,1096129,2140,783374,72,818900,621306,182124,15470,1919,1
+Criminal Act,Property Crime,All,All,746794,1458,466944,62,411643,303100,102573,5970,1037,2
+Criminal Act,Property Crime,Larceny,All,184155,360,129737,70,102035,69430,32155,450,22,3
+Criminal Act,Property Crime,Larceny,Larceny,179247,350,125355,70,99112,66753,31918,441,21,4
+Criminal Act,Property Crime,Larceny,Unauthorized use,898,2,740,82,1029,964,59,6,1,4
+Criminal Act,Property Crime,Larceny,Intrusion of theft,4010,8,3642,91,1894,1713,178,3,,4
+Criminal Act,Property Crime,Stolen Property,All,405,1,390,96,697,587,106,4,,3
+Criminal Act,Property Crime,Fraud,All,443410,866,264525,60,228516,171167,53119,4230,679,3
+Criminal Act,Property Crime,Fraud,Fraud,399672,780,246345,62,200410,152626,43805,3979,663,4
+Criminal Act,Property Crime,Fraud,Fraud using computers etc,19476,38,3881,20,3812,2805,880,127,,4
+Criminal Act,Property Crime,Fraud,Unjust enrichment,29,0,27,93,41,28,13,,,4
+Criminal Act,Property Crime,Fraud,Convenience facilities abuse,2783,5,2160,78,2237,1765,415,57,13,4
+Criminal Act,Property Crime,Fraud,A special law class telecommunications fraud a gold ring damage,17279,34,8102,47,8937,6135,2749,53,,4
+Criminal Act,Property Crime,Fraud,Special act on Prevention of Insurance fraud,4171,8,4010,96,13079,7808,5257,14,3,4
+Criminal Act,Property Crime,Embezzlement,All,66005,129,35494,54,38411,27612,10186,613,155,3
+Criminal Act,Property Crime,Breach of Trust,All,4827,9,4329,90,7802,6024,1455,323,172,3
+Criminal Act,Property Crime,Breach of Trust,Breach of Trust,4415,9,3963,90,7149,5451,1387,311,169,4
+Criminal Act,Property Crime,Breach of Trust,Breach of trust the flood victims.,277,0,245,88,411,364,36,11,2,4
+Criminal Act,Property Crime,Breach of Trust,Material breach of trust certificate,135,0,121,90,242,209,32,1,1,4
+Criminal Act,Property Crime,Destruction,All,47992,94,32469,68,34182,28280,5552,350,9,3
+Criminal Act,Property Crime,Destruction,Destruction,47991,94,32468,68,34181,28279,5552,350,9,4
+Criminal Act,Property Crime,Destruction,Destruction Dentate,1,0,1,100,1,1,,,,4
+Criminal Act,Property Crime,Destruction,Destruction Lethal,,,,,,,,,,4
+Criminal Act,Violent Crimes (Heinousness),All,All,38471,75,34955,91,36511,34131,2097,283,56,2
+Criminal Act,Violent Crimes (Heinousness),Murder,All,806,2,781,97,843,650,174,19,6,3
+Criminal Act,Violent Crimes (Heinousness),Murder,Murder (jockey),285,1,273,96,301,224,64,13,3,4
+Criminal Act,Violent Crimes (Heinousness),Murder,Murder (The outstanding spare conspiracy aiding and abetting),521,1,508,98,542,426,110,6,3,4
+Criminal Act,Violent Crimes (Heinousness),Robbery,All,474,1,467,98,758,649,101,8,28,3
+Criminal Act,Violent Crimes (Heinousness),Robbery,Robbery,333,1,325,98,521,444,69,8,2,4
+Criminal Act,Violent Crimes (Heinousness),Robbery,Robbery Shanghai,111,0,113,102,197,171,26,,26,4
+Criminal Act,Violent Crimes (Heinousness),Robbery,Robbery Dentate,8,0,7,88,10,8,2,,,4
+Criminal Act,Violent Crimes (Heinousness),Robbery,Rape and burglary - provoking the rape,3,0,3,100,2,2,,,,4
+Criminal Act,Violent Crimes (Heinousness),Robbery,Murder by a robber,19,0,19,100,28,24,4,,,4
+Criminal Act,Violent Crimes (Heinousness),Robbery,Lethal intensity,,,,,,,,,,4
+Criminal Act,Violent Crimes (Heinousness),Setting Fire,All,1011,2,937,93,948,779,167,2,,3
+Criminal Act,Violent Crimes (Heinousness),Setting Fire,Ordinary fire,984,2,911,93,922,761,159,2,,4
+Criminal Act,Violent Crimes (Heinousness),Setting Fire,Take charge of arson,19,0,18,95,18,13,5,,,4
+Criminal Act,Violent Crimes (Heinousness),Setting Fire,Deadly fire,8,0,8,100,8,5,3,,,4
+Criminal Act,Violent Crimes (Heinousness),Sexual violence,All,36180,71,32770,91,33962,32053,1655,254,22,3
+Criminal Act,Violent Crimes (Heinousness),Sexual violence,Rape,5235,10,5086,97,5464,5358,82,24,,4
+Criminal Act,Violent Crimes (Heinousness),Sexual violence,Marital sexual abuse,14870,29,14220,96,14596,13829,728,39,9,4
+Criminal Act,Violent Crimes (Heinousness),Sexual violence,Adultery,257,0,247,96,272,265,4,3,,4
+Criminal Act,Violent Crimes (Heinousness),Sexual violence,Such as rape (rape forced rape adultery marital sexual assault quasi-indecent act by compulsion),79,0,69,87,107,102,4,1,,4
+Criminal Act,Violent Crimes (Heinousness),Sexual violence,Rape injuries,108,0,106,98,107,104,3,,,4
+Criminal Act,Violent Crimes (Heinousness),Sexual violence,Rape of equivalence Award,259,0,258,100,264,260,4,,,4
+Criminal Act,Violent Crimes (Heinousness),Sexual violence,Rape the flesh of one¢¥s back in,3,0,3,100,4,4,,,,4
+Criminal Act,Violent Crimes (Heinousness),Sexual violence,Equivalent company rape,,,,,,,,,,4
+Criminal Act,Violent Crimes (Heinousness),Sexual violence,Special robbery and rape,126,0,130,103,136,135,1,,,4
+Criminal Act,Violent Crimes (Heinousness),Sexual violence,Use such as cameras filming,6101,12,5440,89,5592,5260,313,19,3,4
+Criminal Act,Violent Crimes (Heinousness),Sexual violence,Invasion of venue for sexual purposes,826,2,748,91,749,716,32,1,1,4
+Criminal Act,Violent Crimes (Heinousness),Sexual violence,Use obscene communications media,5868,12,4704,80,4891,4347,390,154,1,4
+Criminal Act,Violent Crimes (Heinousness),Sexual violence,Air dense place sexual assault,1030,2,876,85,874,864,6,4,8,4
+Criminal Act,Violent Crimes (Heinousness),Sexual violence,Editing and distributing false videos,565,1,333,59,330,311,16,3,,4
+Criminal Act,Violent Crimes (Heinousness),Sexual violence,Threats and coercion to use filmed material,853,2,550,64,576,498,72,6,,4
+Criminal Act,Violent Crimes (Violence),All,All,174201,340,165319,95,215071,171596,41823,1652,48,2
+Criminal Act,Violent Crimes (Violence),Violence,All,118779,232,114935,97,150973,119159,30892,922,19,3
+Criminal Act,Violent Crimes (Violence),Violence,Violence,117243,229,113431,97,149120,117680,30521,919,19,4
+Criminal Act,Violent Crimes (Violence),Violence,Marital assault,1476,3,1446,98,1785,1437,345,3,,4
+Criminal Act,Violent Crimes (Violence),Violence,Foul play,60,0,58,97,68,42,26,,,4
+Criminal Act,Violent Crimes (Violence),Injury,All,21230,42,20738,98,27197,22458,4649,90,6,3
+Criminal Act,Violent Crimes (Violence),Injury,Injury,21189,41,20699,98,27153,22421,4642,90,6,4
+Criminal Act,Violent Crimes (Violence),Injury,Accidental mortality,41,0,39,95,44,37,7,,,4
+Criminal Act,Violent Crimes (Violence),Intimidation,All,24558,48,23390,95,25049,20767,3806,476,14,3
+Criminal Act,Violent Crimes (Violence),Extortion,All,6799,13,3559,52,5499,4474,965,60,8,3
+Criminal Act,Violent Crimes (Violence),Kidnapping ¡¤ Abduction,All,311,1,293,94,397,279,104,14,,3
+Criminal Act,Violent Crimes (Violence),Kidnapping ¡¤ Abduction,Variety - incentive,306,1,289,94,379,277,102,,,4
+Criminal Act,Violent Crimes (Violence),Kidnapping ¡¤ Abduction,Cane - hidden,,,,,,,,,,4
+Criminal Act,Violent Crimes (Violence),Kidnapping ¡¤ Abduction,Trade on women,,,,,,,,,,4
+Criminal Act,Violent Crimes (Violence),Kidnapping ¡¤ Abduction,National foreign transfer,,,,,,,,,,4
+Criminal Act,Violent Crimes (Violence),Kidnapping ¡¤ Abduction,Trafficking,5,0,4,80,18,2,2,14,,4
+Criminal Act,Violent Crimes (Violence),Kidnapping ¡¤ Abduction,Attracting and deadly injury homicide murder Variety,,,,,,,,,,4
+Criminal Act,Violent Crimes (Violence),Arrest¡¤ Confinement,All,1155,2,1096,95,1815,1363,407,45,,3
+Criminal Act,Violent Crimes (Violence),Arrest¡¤ Confinement,Arrest,49,0,41,84,89,68,16,5,,4
+Criminal Act,Violent Crimes (Violence),Arrest¡¤ Confinement,take charge of arrest,3,0,3,100,5,4,1,,,4
+Criminal Act,Violent Crimes (Violence),Arrest¡¤ Confinement,Homicide arrest,,,,,,,,,,4
+Criminal Act,Violent Crimes (Violence),Arrest¡¤ Confinement,Confinement,1034,2,983,95,1617,1208,369,40,,4
+Criminal Act,Violent Crimes (Violence),Arrest¡¤ Confinement,take charge of detainment,68,0,68,100,102,83,19,,,4
+Criminal Act,Violent Crimes (Violence),Arrest¡¤ Confinement,Held in a fatality,1,0,1,100,2,,2,,,4
+Criminal Act,Violent Crimes (Violence),Violation of The Punishment of Violences Etc. Act (newspaper housing home invasions etc),All,1221,2,1174,96,3531,2540,946,45,1,3
+Criminal Act,Violent Crimes (Violence),Violation of The Punishment of Violences Etc. Act(Formation of Organization Etc. and Activities),All,148,0,134,90,610,556,54,,,3
+Criminal Act,Crime of Counterfeit,All,All,15306,30,12044,79,14660,10011,3967,682,106,2
+Criminal Act,Crime of Counterfeit,Currency,All,489,1,93,19,108,84,23,1,,3
+Criminal Act,Crime of Counterfeit,Valuable Securities Revenue Stamp Postage,All,73,0,58,80,91,73,18,,1,3
+Criminal Act,Crime of Counterfeit,documents,All,13363,26,10712,80,13820,9304,3862,654,104,3
+Criminal Act,Crime of Counterfeit,Seal,All,1381,3,1181,86,641,550,64,27,1,3
+Criminal Act,Public official Crime,All,All,3812,7,2295,60,4354,2247,435,1672,448,2
+Criminal Act,Public official Crime,Abandonment of Duties,All,1203,2,667,55,1314,555,142,617,131,3
+Criminal Act,Public official Crime,Abuse of Authority,All,1868,4,986,53,1994,794,161,1039,218,3
+Criminal Act,Public official Crime,Receiving Bribe,All,532,1,456,86,779,659,104,16,67,3
+Criminal Act,Public official Crime,Giving Bribe,All,209,0,186,89,267,239,28,,32,3
+Criminal Act,Crimes Against Public Morals,All,All,11409,22,10618,93,27750,23264,4422,64,3,2
+Criminal Act,Crimes Against Public Morals,Gambling and Lottery Ticket,All,8943,18,8554,96,25523,21232,4259,32,2,3
+Criminal Act,Crimes Against Public Morals,Gambling and Lottery Ticket,Gambling,8924,17,8535,96,25499,21217,4250,32,2,4
+Criminal Act,Crimes Against Public Morals,Gambling and Lottery Ticket,Lottery,19,0,19,100,24,15,9,,,4
+Criminal Act,Crimes Against Public Morals,Deceased Persons,All,235,0,210,89,353,251,87,15,,3
+Criminal Act,Crimes Against Public Morals,other lewd act,Indecency,2231,4,1854,83,1874,1781,76,17,1,4
+Criminal Act,Crime of Negligence,All,All,9574,19,8602,90,10968,8127,2623,218,45,2
+Criminal Act,Crime of Negligence,Inflicting Bodily Injury and Death Through Negligence,All,3078,6,2799,91,2929,1705,1138,86,3,3
+Criminal Act,Crime of Negligence,Inflicting Bodily Injury and Death Through Negligence,take charge of fruit,3048,6,2769,91,2891,1679,1126,86,3,4
+Criminal Act,Crime of Negligence,Inflicting Bodily Injury and Death Through Negligence,accidental homicide,30,0,30,100,38,26,12,,,4
+Criminal Act,Crime of Negligence,Inflicting Bodily Injury and Death By Occupational Negligence,All,4334,8,4119,95,6240,4971,1140,129,42,3
+Criminal Act,Crime of Negligence,Inflicting Bodily Injury and Death By Occupational Negligence,take charge of negligent in work,3143,6,2995,95,4070,3175,811,84,19,4
+Criminal Act,Crime of Negligence,Inflicting Bodily Injury and Death By Occupational Negligence,professional negligence resulting in death,1191,2,1124,94,2170,1796,329,45,23,4
+Criminal Act,Crime of Negligence,Fire Caused By Negligence,All,2162,4,1684,78,1799,1451,345,3,,3
+Criminal Act,Other Crimes Under The Criminal Act,All,All,96562,188,82597,86,97943,68830,24184,4929,176,2
+Criminal Act,Other Crimes Under The Criminal Act,Reputation,All,30637,60,26686,87,31518,19027,8954,3537,44,3
+Criminal Act,Other Crimes Under The Criminal Act,Obstruction of Exercising A Right,All,6972,14,5786,83,6853,5188,1595,70,17,3
+Criminal Act,Other Crimes Under The Criminal Act,Credit Business Auction,All,17968,35,16965,94,21352,16344,4382,626,31,3
+Criminal Act,Other Crimes Under The Criminal Act,Intrusion Upon A Human Habitation,All,18993,37,12021,63,13453,9979,3261,213,8,3
+Criminal Act,Other Crimes Under The Criminal Act,Violation of Secrecy,All,179,0,111,62,139,80,50,9,2,3
+Criminal Act,Other Crimes Under The Criminal Act,Abandonment,All,249,0,258,104,342,100,238,4,,3
+Criminal Act,Other Crimes Under The Criminal Act,Abandonment,Abandonment,213,0,227,107,299,82,216,1,,4
+Criminal Act,Other Crimes Under The Criminal Act,Abandonment,Organic Marital Rape,3,0,3,100,3,1,2,,,4
+Criminal Act,Other Crimes Under The Criminal Act,Abandonment,Organic lethal,33,0,28,85,40,17,20,3,,4
+Criminal Act,Other Crimes Under The Criminal Act,Traffic Obstruction,All,1299,2,1270,98,1445,1141,237,67,5,3
+Criminal Act,Other Crimes Under The Criminal Act,Obstruction of Performance of official Duties,All,11282,22,11096,98,11793,10015,1702,76,14,3
+Criminal Act,Other Crimes Under The Criminal Act,Obstruction of Performance of official Duties,Obstruction of Performance of official Duties,11163,22,10976,98,11673,9902,1695,76,14,4
+Criminal Act,Other Crimes Under The Criminal Act,Obstruction of Performance of official Duties,take charge of hindering public official,119,0,120,101,120,113,7,,,4
+Criminal Act,Other Crimes Under The Criminal Act,Obstruction of Performance of official Duties,Government interference whose lethal,,,,,,,,,,4
+Criminal Act,Other Crimes Under The Criminal Act,Escape and Harboring Criminals,All,317,1,312,98,625,465,160,,3,3
+Criminal Act,Other Crimes Under The Criminal Act,Perjury Destruction and Concealment of Evidence,All,1988,4,1861,94,2299,1565,658,76,20,3
+Criminal Act,Other Crimes Under The Criminal Act,False Accusation,All,6351,12,5891,93,6960,3979,2738,243,27,3
+Criminal Act,Other Crimes Under The Criminal Act,Crimes Against Public Peace,All,277,0,294,106,1106,900,201,5,4,3
+Criminal Act,Other Crimes Under The Criminal Act,Crime Concerning Insurrection,All,10,0,10,100,16,15,,1,1,3
+Criminal Act,Other Crimes Under The Criminal Act,Crimes Concerning Drinking Water,All,28,0,23,82,28,23,5,,,3
+Criminal Act,Other Crimes Under The Criminal Act,Crimes Concerning Inundation and Water Utilization,All,8,0,8,100,9,6,3,,,3
+Criminal Act,Other Crimes Under The Criminal Act,Others,All,4,0,5,125,5,3,,2,,3
+Special Acts,All,All,All,633846,1238,580141,92,586285,453240,115218,17827,13293,1
+Special Acts,Act On Special Cases Concerning The Punishment Etc. of Crimes of domestic Violence,All,All,1599,3,1554,97,1335,1181,153,1,,2
+Special Acts,Utilization Act and management of livestock excretions,All,All,585,1,573,98,626,549,61,16,49,2
+Special Acts,Act on the prevention and management of infectious disease,All,All,505,1,484,96,998,591,405,2,,2
+Special Acts,Act On Special Measures For Designation and Management of Development Restriction Zones,All,All,273,0,265,97,374,273,94,7,13,2
+Special Acts,Privacy Act,All,All,3594,7,2608,73,3540,2148,1151,241,90,2
+Special Acts,Functional Foods for Health Act,All,All,142,0,142,100,149,95,52,2,3,2
+Special Acts,Violation of Construction Machinery Management Act,All,All,225,0,218,97,267,252,8,7,18,2
+Special Acts,Violation of Framework Act On The Construction Industry,All,All,929,2,926,100,1753,1423,183,147,400,2
+Special Acts,Violation of The Building Act,All,All,2710,5,2666,98,2461,1704,630,127,271,2
+Special Acts,Game Industry Promotion Act,All,All,2964,6,2896,98,4005,2994,1003,8,2,2
+Special Acts,Marriage Brokers Business Management Act,All,All,71,0,64,90,87,66,20,1,3,2
+Special Acts,Minor Offenses Law,All,All,10375,20,7441,72,7693,6582,1046,65,7,2
+Special Acts,Violation of The Employment Insurance Act,All,All,3348,6,3343,100,4098,2272,1823,3,204,2
+Special Acts,Act on Public Waters Management and Reclamation,All,All,12009,23,12006,100,223,194,21,8,18,2
+Special Acts,Public property and Commodity Management Act,All,All,1333,3,1330,100,204,174,29,1,2,2
+Special Acts,How real estate agents.,All,All,1669,3,1641,98,3141,2135,986,20,12,2
+Special Acts,Violation of The Public Health Control Act,All,All,1743,3,1705,98,1836,808,1023,5,17,2
+Special Acts,Public office elections and election fraud prevention law,All,All,1595,3,1412,88,2332,1583,600,149,16,2
+Special Acts,Vilolation of The Customs Act,All,All,467,1,463,99,613,505,102,6,131,2
+Special Acts,Violation of The Act On Special Cases Concerning The Settlement of Traffic Accidents,All,All,68155,133,66560,98,68527,52196,16312,19,4,2
+Special Acts,Violation of The National Technical Qualifications Act,All,All,50,0,50,100,58,40,15,3,5,2
+Special Acts,Violation of The National Security Act,All,All,57,0,52,91,78,50,20,8,2,2
+Special Acts,National Sports Promotion Act,All,All,263,0,246,94,371,357,12,2,,2
+Special Acts,Planning and Use of the National Land Act,All,All,1129,2,1122,99,1468,1114,253,101,130,2
+Special Acts,Violation of The Labor Standards Act,All,All,31604,62,30319,96,26901,23150,3746,5,197,2
+Special Acts,Worker retirement benefits Security Act,All,All,9279,18,8989,97,5807,4975,831,1,21,2
+Special Acts,Fishing Management and Promotion Act,All,All,868,2,808,93,141,130,11,,,2
+Special Acts,Violation of The Trade Union and Labor Relation Adjustment Act,All,All,325,1,313,96,495,445,50,,85,2
+Special Acts,Act On Distribution and Price Stability of Agro-Fishery Producs,All,All,74,0,72,97,241,124,22,95,6,2
+Special Acts, ,All,All,2868,6,2871,100,2107,1162,941,4,98,2
+Special Acts,Violation of The Farmland Act,All,All,455,1,434,95,567,416,132,19,19,2
+Special Acts,Violation of The Clean Air Conservation Act,All,All,2206,4,2198,100,2579,2209,161,209,969,2
+Special Acts,Act On Registration of Credit Business Etc. and Protection of Finance Users,All,All,1654,3,1063,64,2319,1811,391,117,9,2
+Special Acts,Violation of The Road Traffic Act,All,All,11007,22,8946,81,9719,8707,997,15,13,2
+Special Acts,Violation of The Road Traffic Act (Driving Motro Vehicle Without DriverS License)  A126,All,All,25638,50,25306,99,26158,23855,2300,3,6,2
+Special Acts,Violation of The Road Traffic Act (measure the latter incident),All,All,7034,14,5242,74,5351,4462,880,9,2,2
+Special Acts,Violation of The Road Traffic Act (Drink-Driving),All,All,97361,190,96974,100,97526,85169,12354,3,,2
+Special Acts,Violation of The Road Traffic Act (Sobriety Test Refusal),All,All,3108,6,3083,99,3090,2719,370,1,,2
+Special Acts,Violation of The Road Act,All,All,7169,14,7063,98,7954,7181,207,566,1382,2
+Special Acts,Urban and Living Environment Improvement Act,All,All,455,1,450,99,804,560,184,60,17,2
+Special Acts,Violation of The Monopoly Regulation and Fair Trade Act,All,All,17,0,17,100,16,16,,,15,2
+Special Acts,Violation of The Design Protection Act,All,All,158,0,125,79,168,100,50,18,54,2
+Special Acts,Violation of The Act On The Control of Narcotics Etc. (Marijuana),All,All,1741,3,1634,94,1786,1521,258,7,6,2
+Special Acts,Violation of The Act On The Control of Narcotics Etc. (Narcotics),All,All,1971,4,1915,97,1876,845,1021,10,8,2
+Special Acts,Violation of The Act On The Control of Narcotics Etc. ( Psychotropic Drugs),All,All,9484,18,8902,94,11500,8398,3068,34,8,2
+Special Acts,Water Environment Conservation Act,All,All,499,1,493,99,564,489,32,43,170,2
+Special Acts,Act On The Exercise of Sovereign Rights On The ForeignerS Fishing Etc. Within The Exclusive Economic ZoneA126,All,All,117,0,117,100,101,101,,,,2
+Special Acts,Act On Regulation and Punishment of Criminal Proceeds Concealment,All,All,693,1,662,96,866,764,101,1,25,2
+Special Acts,Violation of The Attorney-At-Law Act,All,All,325,1,297,91,386,335,45,6,2,2
+Special Acts,Violation of The Military Service Act,All,All,5287,10,4603,87,4597,4547,42,8,5,2
+Special Acts,Act on the grant administration,All,All,437,1,384,88,1013,670,296,47,75,2
+Special Acts,Act On The Registration of Real Estate Under Actual TitleholderS NameA126,All,All,327,1,322,98,742,464,254,24,25,2
+Special Acts,Violation of The Unfair Competition Prevention and Trade Secret Protection Act,All,All,740,1,645,87,983,737,208,38,118,2
+Special Acts,Violation of The Illegal Check Control Act,All,All,473,1,398,84,351,297,47,7,17,2
+Special Acts,Violation of The Act On Special Cases Concerning Regulation and Punishment of Speculative Acts Etc.,All,All,82,0,81,99,115,87,28,,1,2
+Special Acts,Violation of The Creation and Management of Forest Resources Act,All,All,558,1,519,93,601,523,75,3,14,2
+Special Acts,Violation of The Occupational Safety and Health Act,All,All,2213,4,2205,100,3113,2977,122,14,1767,2
+Special Acts,Management of Mountainous Districts Act,All,All,1832,4,1815,99,1949,1690,231,28,94,2
+Special Acts,Violation of The Trademark Act,All,All,2839,6,2745,97,2926,1461,1417,48,233,2
+Special Acts,Oil and oil alternative fuel industry laws,All,All,348,1,332,95,444,390,43,11,85,2
+Special Acts,Violation of The Ship Safety Act,All,All,1131,2,1130,100,212,185,8,19,81,2
+Special Acts,Vioation of The Ship Personnel Act,All,All,2193,4,2745,125,213,208,4,1,11,2
+Special Acts,Law on the Punishment of the action such as sex trade,All,All,3188,6,3103,97,7533,4946,2540,47,2,2
+Special Acts,Violation of The Water Supply and Waterworks Installation Act,All,All,83,0,78,94,94,75,16,3,5,2
+Special Acts,Violation of The Fisheries Act,All,All,1931,4,1930,100,717,704,13,,5,2
+Special Acts,Violation of The Fishery Resources Management Act,All,All,1655,3,1649,100,655,603,51,1,3,2
+Special Acts,Act on Punishment of Stalking Crimes,All,All,13332,26,12726,96,12810,9721,3020,69,3,2
+Special Acts,Violation of The Food Sanitation Act,All,All,5561,11,5513,99,6408,2562,3815,31,125,2
+Special Acts,Violation of The Use and Protection of Credit Information Act,All,All,23,0,20,87,43,18,10,15,2,2
+Special Acts,Adolescent sexuality and child protection Act (sex purchase the),All,All,668,1,624,93,943,894,43,6,,2
+Special Acts,Adolescent sexuality and child protection Act t (sex exploitation),All,All,2394,5,2095,88,2404,2334,67,3,,2
+Special Acts,The Child Welfare Law,All,All,13890,27,13599,98,15565,8631,6881,53,11,2
+Special Acts,Violation of The Safety Control and Business of Liquified Petroleum Gas Act,All,All,99,0,99,100,121,106,7,8,21,2
+Special Acts,Violation of The Phamarceutical Affairs Act,All,All,960,2,914,95,1330,861,447,22,41,2
+Special Acts,Violation of The Passenger Transport Service Act,All,All,459,1,442,96,618,556,54,8,22,2
+Special Acts,Violation of The Specialized Credit Finance Business Act,All,All,1844,4,894,48,1167,749,310,108,13,2
+Special Acts,Infant Care Act,All,All,83,0,82,99,149,7,139,3,3,2
+Special Acts,Violation of The Establishment of Homeland Reserve Forces Act,All,All,5092,10,4096,80,3976,3971,3,2,,2
+Special Acts,Violation of The Outdoor Advertisements Etc. Control Act,All,All,166,0,142,86,174,142,26,6,19,2
+Special Acts,Violation of The Foreign Exchange Transactions Act,All,All,477,1,468,98,564,412,132,20,42,2
+Special Acts,Safety Control of Dangerous Substances Act,All,All,351,1,344,98,409,380,27,2,190,2
+Special Acts,Violation of The Act On The Regualtion of Conducting Fund-Raising Business Without Permission,All,All,1470,3,1023,70,1909,1092,798,19,30,2
+Special Acts,Medical Appliances Act,All,All,180,0,179,99,217,158,49,10,32,2
+Special Acts,Violation of The Medical Service Act,All,All,2085,4,1982,95,3717,1921,1577,219,69,2
+Special Acts,Violation of The Motor Vehicle Management Act,All,All,23300,46,21179,91,22253,20247,1864,142,241,2
+Special Acts,Violation of The guarantee of Automobile Accident Compensation Act,All,All,16493,32,14341,87,15049,13033,2006,10,216,2
+Special Acts,Act on the capital markets and financial investment,All,All,772,2,471,61,955,775,157,23,96,2
+Special Acts,Violation of The Copyright Act,All,All,59767,117,40424,68,40663,25975,3589,11099,719,2
+Special Acts,Electronic Financial Transactions Act,All,All,12682,25,12255,97,13750,10437,3284,29,8,2
+Special Acts,Violation of The Radio Waves Act,All,All,220,0,218,99,235,209,26,,63,2
+Special Acts,Violation of The Act On Promotion of Information and Communications Network Utilization and Information Protection Etc.,All,All,19634,38,12942,66,15186,8275,5463,1448,49,2
+Special Acts,Violation of The Punishment of Tax Evaders Act,All,All,2583,5,2239,87,3508,2668,483,357,795,2
+Special Acts,Violation of The Tesident Registration Act,All,All,2054,4,1766,86,2517,1171,1321,25,5,2
+Special Acts,Violation of The Parking Lot Act,All,All,76,0,71,93,85,64,18,3,4,2
+Special Acts,The Housing Act,All,All,471,1,469,100,698,463,208,27,42,2
+Special Acts, ,All,All,100,0,95,95,106,99,6,1,42,2
+Special Acts,Vioation of The Employment Security Act,All,All,196,0,180,92,350,287,52,11,13,2
+Special Acts,Violation of The Assembly and Demonstration Act,All,All,397,1,375,94,678,374,146,158,5,2
+Special Acts,Violation of The Juvenile Protection Act,All,All,6033,12,5968,99,7315,3534,3774,7,10,2
+Special Acts,Violation of The Control of Firearms Kives Swords Explosives Etc. Act,All,All,500,1,435,87,575,497,76,2,10,2
+Special Acts,Minimum Wages Act,All,All,381,1,373,98,179,127,52,,,2
+Special Acts,Its sanitary management of Livestock Products Act,All,All,332,1,332,100,388,275,102,11,51,2
+Special Acts,Violation of The Immigration Control Act,All,All,2155,4,1984,92,2498,1786,598,114,111,2
+Special Acts,Violation of The Protection of Communications Secrets Act,All,All,339,1,316,93,384,209,162,13,1,2
+Special Acts,Act On The Aggravated Punishment Etc. of Specific Crimes (Hit and Run Vehicle),All,All,8009,16,7481,93,7509,6110,1394,5,1,2
+Special Acts,Violation of The Patent Act,All,All,123,0,89,72,122,93,24,5,41,2
+Special Acts,Violation of The Wastes Control Act,All,All,1990,4,1872,94,2369,2032,191,146,608,2
+Special Acts,Violation of The Act On The Regulation of Amusement Businessess Affecting Public Morals,All,All,68,0,65,96,123,86,37,,,2
+Special Acts,Violation of The River Act,All,All,178,0,167,94,273,216,51,6,7,2
+Special Acts,Violation of The School Health Act,All,All,,,,,,,,,,2
+Special Acts,A law on the establishment and operation of academies and private lessons,All,All,326,1,320,98,351,128,221,2,2,2
+Special Acts,Trucking Transport Business Act,All,All,1307,3,1294,99,1543,1443,82,18,53,2
+Special Acts,The fire compensation and insurance law,All,All,9,0,8,89,8,7,1,,,2
+Special Acts, ,All,All,1049,2,1047,100,1283,1004,277,2,330,2
+Special Acts,Chemicals Control Act,All,All,397,1,395,100,473,412,51,10,163,2
+Special Acts,Other Special Acts,All,All,65554,128,62984,96,50818,37195,12548,1075,1934,2

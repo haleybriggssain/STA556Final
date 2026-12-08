@@ -19,8 +19,9 @@ $$
 $\mu_{\text{male}}$ represents the mean number of arrested males by crime type and $\mu_{\text{female}}$
 represents the mean number of arrested females by crime type.
 
-The data comes from the KOrean Statistical Information Service (KOSIS) 'Crime and Safety'
-section (https://kosis.kr/eng/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ETITLE&parmTabId=M_01_01#content-group).
+The data comes from the [Korean Statistical Information Service (KOSIS)](https://kosis.kr/eng/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ETITLE&parmTabId=M_01_01#content-group)
+"Crime and Safety"
+section.
 It displays "Total Number of Crime Occurrence (Cases)", "Occurrence Rate (Number/ Hundred
 Thousand Persons)", "Number of Arrests (Cases)", "Arrest Rate (%)", "Number of Arrested suspects
 (In person)", "Number of Arrested suspects-Male (In person)", "Number of Arrested suspects-Female

@@ -5,9 +5,15 @@ format: html
 jupyter: python3
 ---
 
-# 1. Question and Data
 
 Are more males arrested than females in South Korea based on 2014 data?
+
+$$
+\begin{aligned}
+H_0 &: \mu_{\text{male}} - \mu_{\text{female}} = 0 \\
+H_a &: \mu_{\text{male}} - \mu_{\text{female}} > 0
+\end{aligned}
+$$
 
 The data comes from the KOrean Statistical Information Service (KOSIS) 'Crime and Safety'
 section (https://kosis.kr/eng/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ETITLE&parmTabId=M_01_01#content-group).
@@ -22,21 +28,70 @@ The variables "Number of Arrested suspects-Female (In person)" and "Number of Ar
 subcategories, or subsubcategories are not necessary; however, the various categories are useful in order
 to fully explore the data.
 
+# Final Results
+
+```{python}
+#| echo: false
+import pandas as pd
+import numpy as np
+from pathlib import Path
+import matplotlib.pyplot as plt
+
+DATA_DIR = Path("../data")
+PROCESSED_DIR = DATA_DIR / "processed"
+
+processed = pd.read_csv(PROCESSED_DIR / "processed.csv", encoding="latin-1")
+
+male = "Number of Arrested suspects-Male (In person)"
+female = "Number of Arrested suspects-Female (In person)"
+
+males = (processed.loc[processed["level"] == 4])[male]
+females = (processed.loc[processed["level"] == 4])[female]
+```
+
+``` {python}
+rng = np.random.default_rng(444)
+N_PERM = 10000
+
+observed_difference = (males.mean() - females.mean())
+combined = np.concatenate([males.dropna(), females.dropna()])
+n_males = len(males.dropna())
+null_distribution = np.empty(N_PERM)
+
+for i in range(N_PERM):
+    permuted = rng.permutation(combined)
+    males_perm = permuted[:n_males]
+    females_perm = permuted[n_males:]
+    null_distribution[i] = (males_perm.mean() - females_perm.mean())
+```
+
+A permutation test can be used to test our hypothesis given only the one sample of data from 2014. The test
+creates a distribution of randomly calculated differences between the two groups, male
+and female. It shuffles group labels (without replacement) on the data to simulate what happens if
+the $\H_0$ ($\mu_{\text{male}} = \mu_{\text{female}}$) were true.
+
+``` {python}
+plt.hist(null_distribution)
+plt.axvline(observed_difference, color = "red")
+plt.xlabel("Difference in means")
+plt.ylabel("Frequency")
+plt.show()
+```
+
+``` {python}
+p_value = (1 + np.sum(null_distribution >= observed_difference) ) / (N_PERM + 1)
+```
+
+Assuming that the mean difference between the number of arrests for males and females is zero, the
+probability of getting results equal to or more extreme than our observed difference
+(`{python} f"{observed_difference:.2f}"`) is about `{python} f"{p_value:.2f}"`.
+Because the p-value is
+not less than the alpha ($\alpha = 0.05$), then we fail to reject the null hypothesis and say that
+there is not sufficient evidence to say that the true mean for males arrested is greater than the true
+mean for females arrested.
+
+# Limitations
+
 The main limitation of the data is that it only includes 2014 arrests. In order to understand how
 arrests are in South Korea more recently, it would be better to get data from more recent years. Despite
 that, the data can still be useful to understand South Korean arrests in general.
-
-# 2. Reproducible Data Workflow
-
-The columns need to be updated, the values in the first four columns need to align with each other, the
-data types need to be fixed, and the missing data points need to be addressed.
-
-# 3. Modular Python Code
-
-The functions clean_columns and percentage_column in the src folder are used for the data to be cleaned
-and processed in 01-clean-raw-data.ipynb and 02-process-clean-data.ipynb. The function clean_columns
-simplifies or alters column values. The function percentage_column creates a percentage column. For this
-data, percentage_column is used to create a Male Arrest Rate and a Female Arrest Rate. 
-
-# 4. Analysis and Visualization
-
